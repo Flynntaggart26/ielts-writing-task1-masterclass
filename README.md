@@ -1,65 +1,121 @@
-# ✍️ IELTS Writing Task 1 Masterclass
+# ielts-writing-task1-masterclass
 
-### 🌐 Live Site: https://flynntaggart26.github.io/ielts-writing-task1-masterclass/
+<p align="center">
+  <a href="https://github.com/Flynntaggart26"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository"></a>
+  <a href="https://flynntaggart26.github.io/ielts-writing-task1-masterclass/"><img src="https://img.shields.io/badge/Live-Demo-1a365d?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Live Demo"></a>
+  <a href="https://github.com/Flynntaggart26/ielts-writing-task1-masterclass/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-ffffff?style=for-the-badge" alt="License"></a>
+</p>
 
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Site-Try_it_now-2b6cb0?style=for-the-badge)](https://flynntaggart26.github.io/ielts-writing-task1-masterclass/)
-![HTML5](https://img.shields.io/badge/HTML5-single--file-E34F26?logo=html5&logoColor=white)
-![No dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen)
-![Offline](https://img.shields.io/badge/works-offline-blue)
+<br />
 
-An interactive, offline-first workbook for **IELTS Academic Writing Task 1**.
-Every chart type the exam can throw at you — each one twice — with Band 9 model answers,
-examiner analysis, and a built-in exam simulator.
+# IELTS Writing Task 1 Masterclass: 14 x 7 Chart Types
 
-## 🚀 Quick Start
+<p align="center">
+  <a href="https://flynntaggart26.github.io/ielts-writing-task1-masterclass/"><img src="https://img.shields.io/badge/Live-Site-1a365d?style=for-the-badge" alt="Live Site"></a>
+</p>
 
-No install, no build. Either:
+<br />
 
-- **Online** — open the live site above 👆, or
-- **Offline** — download `index.html` and open it in any browser
+## Project Overview
 
-## 📊 14 Tasks — 7 Chart Types × 2
+The IELTS Writing Task 1 Masterclass is a comprehensive interactive workbook designed for IELTS Academic candidates aiming for Band 9. This workbook contains 14 carefully crafted tasks covering 7 chart types x 2 variations each, providing extensive practice for the most challenging chart types the exam can present.
 
-| # | Type | Topic |
-|---|------|-------|
-| 1–2 | 📈 Line Graph | Coffee consumption · Renewable energy share |
-| 3–4 | 📊 Bar Chart | International students · Weekly working hours |
-| 5–6 | 🥧 Pie Chart | Energy sources in France · Why study abroad |
-| 7–8 | 📋 Table | House prices · Smartphone ownership |
-| 9–10 | ⚙️ Process Diagram | Instant coffee production · The water cycle |
-| 11–12 | 🗺️ Map | Village change 1930→2010 · Hospital redesign (future plan) |
-| 13–14 | 🔀 Mixed Charts | Cinema visits (bar + pie) · CO₂ emissions (table + line) |
+Live Demo: https://flynntaggart26.github.io/ielts-writing-task1-masterclass/
+Offline Use: Download index.html and open in any modern browser. No installation or network required.
+## Features
 
-Every task includes: authentic exam prompt + chart + data table + **Band 9 model answer**
-(164–191 words, color-coded: Introduction / Overview / Detail 1 / Detail 2) +
-examiner analysis + golden phrases + writing box.
+- 14 Tasks across 7 Chart Types x 2 variations each
+- Paraphrase Lab quiz with instant feedback
+- Examiner Scoring Guide for Band 9 criteria
+- 20-minute Exam Simulator with Plan-Write-Check phases
+- Live Word Counters with 150-word goal bar
+- Vocab Bank with 6 tabs (trend, comparison, pie/table, process, map, overview)
+- 7-day Study Plan
+- Band 9 Checklist
+- Difficulty Badges (Hard/Very Hard/Extreme)
+- Dark Mode toggle
+- Responsive Design for desktop/tablet/mobile
+- Print/PDF Friendly
 
-## ✨ Features
+## Technology Stack
 
-- **Paraphrase Lab** — 5-question interactive quiz with instant feedback
-- **Examiner scoring guide** — what TA / CC / LR / GRA Band 9 really requires
-- **20-minute exam simulator** — timer with Plan → Write → Check phases
-- **Live word counters** with the 150-word goal bar, progress saved via `localStorage`
-- **Vocab bank** (6 tabs: trend, comparison, pie/table, process, map, overview frames)
-- **7-day study plan**, Band 9 checklist, difficulty badges, dark mode 🌙
-- Responsive + print/PDF friendly
+- HTML5 - Structure and semantic markup
+- CSS3 - Styling, responsive design, dark mode, print optimization
+- Vanilla JavaScript - Interactive functionality (Paraphrase Lab quiz, timer, word counters, localStorage persistence)
+- Zero Dependencies - entire app is one index.html file
 
-## 🗓 Suggested 7-Day Plan
+## Quick Start
+
+### Online Usage
+1. Visit the live site: https://flynntaggart26.github.io/ielts-writing-task1-masterclass/
+2. No installation required - works instantly in any modern browser
+
+### Offline Usage
+1. Download or clone this repository
+2. Open index.html in any modern web browser (Chrome, Firefox, Safari, Edge)
+3. No build step or dependencies required
+
+## Repository Structure
+
+```html
+ielts-writing-task1-masterclass/
+|-- index.html
+|   # Main application (single-page HTML + CSS + JS)
+|-- README.md
+|   # This file - documentation and overview
+|-- generate_worksheet.py
+|   # Optional: Python script to regenerate workbook from question bank
+|-- LICENSE
+|   # MIT License
+|-- .github/
+    # GitHub Actions and workflows
+```
+
+## How to Use This Workbook
+
+### For Students
+1. Online: Visit the live site for instant access
+2. Offline: Open index.html in your browser
+3. Select a Task: Navigate to the task number (1-14) you want to practice
+4. Read the Prompt: authentic IELTS Writing Task 1 prompt with chart
+5. Review Model Answer: Band 9 example with color-coded sections
+6. Complete the Paraphrase Lab: 5-question quiz testing your paraphrasing
+7. Set Timer: Use the 20-minute exam simulator
+8. Write Your Response: Use the writing box to practice
+9. Check Word Count: Live counter with 150-word goal
+10. Review Examiner Feedback: TA / CC / LR / GRA analysis
+
+### For Teachers/Coaches
+- Use as in-class practice material
+- Assign specific tasks based on student needs
+- Print model answers and examiner analysis for grading
+- Customize the Paraphrase Lab quiz questions
+- Track student progress through the 7-day study plan
+- Use the vocab bank to teach chart-specific language
+
+## 7-Day Study Plan
 
 | Day | Focus |
 |-----|-------|
-| 1 | Line + Bar (Tasks 1–2) — overviews + trend language |
-| 2 | Bar + Pie (Tasks 3–4) + Paraphrase Lab quiz |
-| 3 | Pie + Table (Tasks 5–6), timed writing of Task 7 |
-| 4 | Table (Task 8) + rewrite Task 7 (2nd attempts ≈ +0.5 band) |
-| 5 | Process (Tasks 9–10) — passive voice drills |
-| 6 | Map (Tasks 11–12) — past vs. future passive |
-| 7 | Mixed (Tasks 13–14) + full timed mock of Task 14 |
+| 1 | Line + Bar (Tasks 1-2) - overviews + trend language |
+| 2 | Bar + Pie (Tasks 3-4) + Paraphrase Lab quiz |
+| 3 | Pie + Table (Tasks 5-6), timed writing of Task 7 |
+| 4 | Table (Task 8) + rewrite Task 7 (2nd attempts ~ +0.5 band) |
+| 5 | Process (Tasks 9-10) - passive voice drills |
+| 6 | Map (Tasks 11-12) - past vs. future passive |
+| 7 | Mixed (Tasks 13-14) + full timed mock of Task 14 |
 
-## 🛠 Built With
+## License
 
-HTML5 + CSS3 + vanilla JavaScript. Zero dependencies — the whole app is one `index.html`.
+This project is MIT licensed.
+- Free: For personal study, educational use, and commercial modification
+- Required: Include the original copyright notice and license
+- Not Allowed: Misrepresent the license or use without attribution
 
-## 📄 License
+## Contact
 
-Free for personal study use.
+- GitHub: https://github.com/Flynntaggart26
+- Live Site: https://flynntaggart26.github.io/ielts-writing-task1-masterclass/
+- Email: Available via GitHub profile
+
+<p><sub>Built with <3 for IELTS preparation</sub></p>
